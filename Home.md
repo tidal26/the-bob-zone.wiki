@@ -1,7 +1,8 @@
 # Robert's Tech Journal
+Welcome to my collection
 ## Course Journals
 * [[SYS-140-02]]
 
 ***
 
-## Topics
+## Topics of Interest
