@@ -1,1 +1,1 @@
-In this lab, we examined a memory dump file using Volatility
+In this lab, we examined a memory dump file using Volatility, a forensics tool which scans running processes.
