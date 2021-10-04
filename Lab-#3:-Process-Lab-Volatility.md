@@ -1,0 +1,1 @@
+In this lab, we examined a memory dump file using Volatility
