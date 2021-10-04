@@ -2,6 +2,7 @@
 Welcome to my collection
 ## Course Journals
 * [[SYS-140]]
+* [[Weekly Journals]]  
 
 ***
 
