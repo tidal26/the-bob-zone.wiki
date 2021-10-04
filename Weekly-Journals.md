@@ -5,5 +5,5 @@
 # Week Three  
 [Link](https://docs.google.com/document/d/1ivem24afKiKWmcGg_M5G2Mw7vhROpuNRrFzwf0Y9WZo/edit?usp=sharing)
 # Week Four  
-[Link}(https://docs.google.com/document/d/19J_zgDKmBMEHPd7bIjiVsS501rlOHW7t6t1VV9SFW-U/edit?usp=sharing)
+[Link](https://docs.google.com/document/d/19J_zgDKmBMEHPd7bIjiVsS501rlOHW7t6t1VV9SFW-U/edit?usp=sharing)
 # Week Five  
