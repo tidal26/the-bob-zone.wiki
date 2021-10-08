@@ -1,2 +1,2 @@
-***  
-In this lab, I researched information on CPUs in mobile devices, as well as desktop computers.
+In this lab, I researched information on CPUs in mobile devices, as well as desktop computers.  
+[Link to Lab](https://docs.google.com/document/d/1GMWAD02H1JYx_ulo_nG_NhMfa6aVFSwIe6H_IiXxNA0/edit?usp=sharing)
