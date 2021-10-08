@@ -1,0 +1,1 @@
+In this lab, we researched the internal components of a hard disk drive, such as the platters, read/write heads, sectors, and clusters. We also researched different HDDs and solid-state drives (SSD), and compared their specficiations. 
