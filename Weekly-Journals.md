@@ -8,3 +8,5 @@
 [Link](https://docs.google.com/document/d/19J_zgDKmBMEHPd7bIjiVsS501rlOHW7t6t1VV9SFW-U/edit?usp=sharing)
 # Week Five  
 [Link](https://docs.google.com/document/d/1oIXqvwz54OReQbthV1wgxIbgO0KfIYPbeO-UqJERt-o/edit?usp=sharing)
+# Week Six  
+[Link](https://docs.google.com/document/d/1vd_ffxzS5DfOxnuJPPPsUkjZx_6gKumOGZp7h1dilcY/edit?usp=sharing)
